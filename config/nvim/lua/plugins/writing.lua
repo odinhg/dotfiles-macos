@@ -22,7 +22,9 @@ return {
   {
     "Julian/lean.nvim",
     event = { "BufReadPre *.lean", "BufNewFile *.lean" },
-    dependencies = { "neovim/nvim-lspconfig", "nvim-lua/plenary.nvim" },
-    opts = { mappings = true },
+    -- Configured via vim.g.lean_config; the plugin no longer has setup().
+    init = function()
+      vim.g.lean_config = { mappings = true }
+    end,
   },
 }
