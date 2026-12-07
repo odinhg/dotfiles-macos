@@ -35,6 +35,7 @@ in
     unzip
     zip
     btop
+    poppler-utils # pdftotext, pdfinfo, pdfimages, ...
 
     # Development
     uv
