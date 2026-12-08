@@ -87,6 +87,7 @@ in
     EDITOR = "nvim";
     VISUAL = "nvim";
     NODE_EXTRA_CA_CERTS = "/etc/ssl/certs/ca-certificates.crt";
+    BAT_THEME = "ansi"; # follow Ghostty's Cockpit palette
   };
 
   programs.zsh = {
@@ -128,7 +129,25 @@ in
   };
 
   # Ctrl-R history search and Ctrl-T file search. Hooks into zsh automatically.
-  programs.fzf.enable = true;
+  programs.fzf = {
+    enable = true;
+    # Cockpit palette (config/nvim/lua/cockpit/palette.lua)
+    colors = {
+      fg = "#b0594a";
+      "fg+" = "#ffc8b4";
+      "bg+" = "#2c0f0e";
+      hl = "#ffa23a";
+      "hl+" = "#ffa23a";
+      info = "#8a3a2f";
+      prompt = "#ff3d2e";
+      pointer = "#ff3d2e";
+      marker = "#ffa23a";
+      spinner = "#d6281c";
+      header = "#8a3a2f";
+      border = "#3d1513";
+      gutter = "-1";
+    };
+  };
 
   # Prompt. Config lives in config/starship.toml (linked at the bottom).
   programs.starship.enable = true;

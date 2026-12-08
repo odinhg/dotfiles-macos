@@ -9,7 +9,7 @@ This is my Mac setup. It uses nix-darwin and Home Manager, so apps, settings and
 - `home.nix` has my user setup: CLI tools, git, zsh and so on.
 - `config/` has the dotfiles for Neovim, Ghostty, AeroSpace and Sketchybar.
 
-The folders in `config/` are symlinked into `~/.config`, so I can edit them and see the result right away, without rebuilding. Neovim has its own [README](config/nvim/README.md).
+The folders in `config/` are symlinked into `~/.config`, so I can edit them and see the result right away, without rebuilding. Neovim has its own [README](config/nvim/README.md). Everything uses one dark red theme, described in [DESIGN.md](DESIGN.md).
 
 CLI tools come from Nix. GUI apps come from Homebrew, but the list is kept in `configuration.nix`, and anything I install outside that list gets removed on the next rebuild.
 

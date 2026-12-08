@@ -1,4 +1,4 @@
-# Minimal single-line prompt.
+# Minimal single-line prompt in the Cockpit palette (nvim/lua/cockpit/palette.lua).
 # Modules only appear when relevant (git repo, Python venv, nix shell, ...).
 add_newline = false
 
@@ -14,33 +14,33 @@ $character"""
 [directory]
 truncation_length = 3
 truncate_to_repo = true
-style = "bold blue"
+style = "bold #ff3d2e"
 
 [git_branch]
 format = "[$symbol$branch]($style) "
 symbol = " "
-style = "purple"
+style = "#ffa23a"
 
 [git_status]
 format = "([$all_status$ahead_behind]($style) )"
-style = "red"
+style = "#ff6b2b"
 
 [python]
 format = "[$symbol($virtualenv)]($style) "
 symbol = " "
-style = "yellow"
+style = "#d4a45c"
 
 [nix_shell]
 format = "[$symbol$state]($style) "
 symbol = " "
-style = "cyan"
+style = "#ffb48c"
 
 [cmd_duration]
 min_time = 2000
 format = "[$duration]($style) "
-style = "dimmed white"
+style = "#8a3a2f"
 
 [character]
-success_symbol = "[❯](green)"
-error_symbol = "[❯](red)"
-vimcmd_symbol = "[❮](green)"
+success_symbol = "[❯](#d6281c)"
+error_symbol = "[❯](bold #ffa23a)"
+vimcmd_symbol = "[❮](#d6281c)"

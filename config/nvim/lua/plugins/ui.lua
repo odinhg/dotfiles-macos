@@ -1,10 +1,15 @@
 return {
+  -- The colorscheme is local: colors/cockpit.lua (loaded in init.lua).
+
+  -- One icon color for every filetype, so icons stay in the red palette.
   {
-    "zenbones-theme/zenbones.nvim",
-    dependencies = { "rktjmp/lush.nvim" },
-    lazy = false,
-    priority = 1000,
-    config = function() vim.cmd.colorscheme("duckbones") end,
+    "nvim-tree/nvim-web-devicons",
+    lazy = true,
+    config = function()
+      local devicons = require("nvim-web-devicons")
+      devicons.setup({ color_icons = false })
+      devicons.set_default_icon("", require("cockpit.palette").dim, 167)
+    end,
   },
 
   {
@@ -20,12 +25,24 @@ return {
     dependencies = { "nvim-tree/nvim-web-devicons" },
     opts = {
       options = {
+        theme = "cockpit",
         globalstatus = true,
         component_separators = "",
-        section_separators = "",
+        -- Shade-block fades into the panel (see lua/cockpit/palette.lua);
+        -- the mode and location blocks use short ones, as in tmux.
+        section_separators = {
+          left = require("cockpit.palette").glyphs.long.fade,
+          right = require("cockpit.palette").glyphs.long.rise,
+        },
       },
       sections = {
-        lualine_a = { { "mode", fmt = function(s) return s:sub(1, 1) end } },
+        lualine_a = {
+          {
+            "mode",
+            fmt = function(s) return s:sub(1, 1) end,
+            separator = { right = require("cockpit.palette").glyphs.short.fade },
+          },
+        },
         lualine_b = { "branch", "diff" },
         lualine_c = { { "filename", path = 1 } },
         lualine_x = {
@@ -42,7 +59,7 @@ return {
           "diagnostics",
         },
         lualine_y = { "filetype" },
-        lualine_z = { "location" },
+        lualine_z = { { "location", separator = { left = require("cockpit.palette").glyphs.short.rise } } },
       },
       extensions = { "neo-tree", "lazy" },
     },

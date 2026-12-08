@@ -12,9 +12,9 @@ for sid in 1 2 3 4 5; do
         | sort -u | paste -sd ',' - | sed 's/,/ · /g')
 
     if [ "$sid" = "$focused" ]; then
-        args+=(--set "space.$sid" drawing=on background.drawing=on label="$sid  $apps")
+        args+=(--set "space.$sid" drawing=on background.drawing=on label.color=0xffffc8b4 label="$sid  $apps")
     elif [ -n "$apps" ]; then
-        args+=(--set "space.$sid" drawing=on background.drawing=off label="$sid  $apps")
+        args+=(--set "space.$sid" drawing=on background.drawing=off label.color=0xffb0594a label="$sid  $apps")
     else
         args+=(--set "space.$sid" drawing=off)
     fi

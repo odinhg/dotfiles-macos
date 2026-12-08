@@ -3,30 +3,33 @@ shell-integration-features = ssh-terminfo,ssh-env
 keybind = cmd+t=new_window
 window-show-tab-bar = never
 
-# Colors
-background = 11172b
-foreground = f2e8cf
-cursor-color = f2e8cf
-cursor-text = 11172b
-selection-background = 2a3a6b
-selection-foreground = f2e8cf
+# Colors: Cockpit, a dark red instrument-panel theme (palette in
+# nvim/lua/cockpit/palette.lua). Greens/blues are remapped to brass/rose
+# so every program stays in the red range.
+background = 0c0505
+foreground = e8907a
+cursor-color = ff3d2e
+cursor-text = 0c0505
+selection-background = 3d1513
+selection-foreground = ffc8b4
+split-divider-color = 3d1513
 
-palette = 0=#1d2338
-palette = 1=#f7768e
-palette = 2=#9ece6a
-palette = 3=#e0af68
-palette = 4=#7aa2f7
-palette = 5=#bb9af7
-palette = 6=#7dcfff
-palette = 7=#c8c3b0
-palette = 8=#3b4366
-palette = 9=#ff7a93
-palette = 10=#b9f27c
-palette = 11=#ffc777
-palette = 12=#82aaff
-palette = 13=#c099ff
-palette = 14=#86e1fc
-palette = 15=#f2e8cf
+palette = 0=#1a0a09
+palette = 1=#d6281c
+palette = 2=#d4a45c
+palette = 3=#ffa23a
+palette = 4=#c8524a
+palette = 5=#f06a8a
+palette = 6=#ffb48c
+palette = 7=#c88878
+palette = 8=#6b2c25
+palette = 9=#ff3d2e
+palette = 10=#e8c088
+palette = 11=#ffc070
+palette = 12=#e87468
+palette = 13=#ff8fab
+palette = 14=#ffd0b0
+palette = 15=#ffe4d8
 
 # Font
 font-family = Monoid
@@ -37,6 +40,4 @@ font-thicken = true
 # Window
 window-padding-x = 8
 window-padding-y = 4
-background-blur = macos-glass-regular
-background-opacity = 0.2
 macos-titlebar-style = hidden 
