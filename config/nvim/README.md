@@ -30,6 +30,8 @@ Leader is Space, local leader is `,`.
 | `<leader>n` | File tree |
 | `<leader>ft` | Terminal |
 | `<leader>lg` | LazyGit |
+| `<leader>oa` / `os` | OpenCode: ask about `@this` / pick a prompt or command |
+| `go{motion}` / `goo` | Send range / line to OpenCode |
 | `<leader>xx` / `xX` | Trouble: buffer / all diagnostics (`a` in the list: code action) |
 | `<leader>tp` | Typst preview |
 | `<leader>tg` | Toggle grammar checking |

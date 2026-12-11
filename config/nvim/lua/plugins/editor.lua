@@ -74,6 +74,21 @@ return {
   },
   { "kdheepak/lazygit.nvim", cmd = "LazyGit", dependencies = { "nvim-lua/plenary.nvim" } },
 
+  -- OpenCode: connects to a running `opencode`, or opens one in a vsplit.
+  {
+    "nickjvandyke/opencode.nvim",
+    init = function()
+      ---@type opencode.Opts
+      vim.g.opencode_opts = {}
+    end,
+    keys = {
+      { "<leader>oa", function() require("opencode").ask("@this: ") end, mode = { "n", "x" }, desc = "Ask OpenCode" },
+      { "<leader>os", function() require("opencode").select() end, mode = { "n", "x" }, desc = "Select OpenCode action" },
+      { "go", function() return require("opencode").operator("@this") end, mode = { "n", "x" }, expr = true, desc = "Send range to OpenCode" },
+      { "goo", function() return require("opencode").operator("@this") .. "_" end, expr = true, desc = "Send line to OpenCode" },
+    },
+  },
+
   {
     "lukas-reineke/indent-blankline.nvim",
     main = "ibl",
