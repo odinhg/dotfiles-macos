@@ -93,6 +93,7 @@ Example (tmux):
 | `config/starship.toml`                      | Prompt colors                                             |
 | `config/sketchybar/` (rc and `plugins/`)    | Menu bar colors (`0xAARRGGBB`)                            |
 | `config/claude/statusline.sh`               | Claude Code status line                                   |
+| `config/opencode/themes/cockpit.json`       | OpenCode theme (selected in `config/opencode/cli.json`)   |
 | `home.nix`                                  | fzf colors, `BAT_THEME = "ansi"`                          |
 
 ## Theming a new tool

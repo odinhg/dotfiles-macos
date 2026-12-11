@@ -166,6 +166,8 @@ in
   xdg.configFile."sketchybar".source = link "sketchybar";
   xdg.configFile."tmux".source = link "tmux";
   xdg.configFile."opencode/opencode.jsonc".source = link "opencode/opencode.jsonc";
+  xdg.configFile."opencode/cli.json".source = link "opencode/cli.json";
+  xdg.configFile."opencode/themes".source = link "opencode/themes";
   xdg.configFile."htop/htoprc".source = link "htop/htoprc";
   xdg.configFile."gh/config.yml".source = link "gh/config.yml";
   home.file.".claude/settings.json".source = link "claude/settings.json";
